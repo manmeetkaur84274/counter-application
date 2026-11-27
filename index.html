@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+  
+h2{
+    color:rgba(195, 125, 21, 0.91);
+    font-size: 30px;
+    font-weight: 800;
+
+}
+
+.display{
+
+    height: 100px;
+    color: rgb(65, 87, 88);
+
+}
+    button{
+        padding: 20px 30px ;
+        border-radius: 10px;
+        border: none;
+        background-color: cadetblue;
+        color: white;
+        font-size: 15px;
+        font-weight: 800;
+
+        &:hover{
+        color: sienna;
+       
+       
+        }
+    }
+
+  
+
+    
+</style>
+<body>
+
+
+   
+ <h2>counter applicationn</h2>
+
+ <h3 class="count">0</h3>
+
+    <button class="increment">+</button>
+    <button class="decrement ">-</button>
+    <button class="reset">reset</button>
+
+
+
+  
+   
+    
+</body>
+<script>
+
+    let count=0
+
+   let display= document.querySelector(".count")
+   let increase=document.querySelector(".increment")
+
+   let decrease=document.querySelector(".decrement")
+   let reset=document.querySelector(".reset")
+    increase.addEventListener('click',function(){
+        // console.log("HEllo");
+         count++;
+    
+    display.textContent=count;
+    
+    
+});
+
+    
+//    increase.addeventlistener("click",function(){
+//     console.log("Hello");
+    
+//     count++;
+    
+//     display.textContent=count;
+    
+    
+// });
+
+
+decrease.addEventListener("click",function(){
+       console.log("Hello dec");
+    if (count>0) {
+        count--;
+    }
+    // count--;
+
+
+    display.textContent=count;
+   });
+
+   reset.addEventListener("click",function(){
+    count=0
+    display.textContent=count;
+
+   });
+
+   
+</script>
+   
+</html>
